@@ -56,6 +56,9 @@ jobs:
             git push
           fi
 
+      - name: Stamp asset versions so browsers load the newest files
+        run: sed -i "s/?v=dev/?v=${GITHUB_RUN_ID}/g" index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
