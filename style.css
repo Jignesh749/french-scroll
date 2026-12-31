@@ -1,0 +1,76 @@
+:root {
+  --bg: #14121f;
+  --ink: #fbf8ff;
+  --muted: rgba(251, 248, 255, .68);
+  --chip: rgba(255, 255, 255, .14);
+  --bar-h: 58px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.bar { position: fixed; inset: 0 0 auto 0; height: var(--bar-h); z-index: 10; display: flex; align-items: center;
+  gap: 10px; padding: 0 12px; padding-top: env(safe-area-inset-top);
+  background: linear-gradient(to bottom, rgba(20, 18, 31, .92), rgba(20, 18, 31, 0)); }
+.brand { font-weight: 800; letter-spacing: -.02em; font-size: 18px; white-space: nowrap; }
+.brand span { color: #ffb86b; }
+.controls { display: flex; gap: 6px; margin-left: auto; min-width: 0; }
+select, .pill { background: var(--chip); color: var(--ink); border: 1px solid rgba(255,255,255,.18); border-radius: 999px;
+  padding: 7px 10px; font: inherit; font-size: 13px; max-width: 42vw; text-overflow: ellipsis; }
+select option, select optgroup { color: #111; }
+.pill[aria-pressed="true"] { background: #ffb86b; color: #1b1526; border-color: #ffb86b; font-weight: 700; }
+
+#feed { height: 100dvh; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; }
+.card { position: relative; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: flex;
+  flex-direction: column; justify-content: center; padding: calc(var(--bar-h) + 18px) 76px 64px 24px; outline: none;
+  cursor: pointer; user-select: none; }
+.card:focus-visible { box-shadow: inset 0 0 0 3px #ffb86b; }
+
+.meta { position: absolute; top: calc(var(--bar-h) + 10px); left: 24px; right: 76px; display: flex; flex-wrap: wrap; gap: 6px; }
+.meta span { background: var(--chip); border-radius: 999px; padding: 4px 10px; font-size: 12px; color: var(--muted); }
+.meta .kind { text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: var(--ink); }
+
+.body { max-width: 680px; }
+.front { font-size: clamp(28px, 6.4vw, 46px); line-height: 1.18; font-weight: 750; margin: 0 0 14px; letter-spacing: -.01em; }
+.card.long .front { font-size: clamp(22px, 4.8vw, 32px); }
+.forms { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 6px; font-size: clamp(18px, 4.4vw, 24px); }
+.forms li { background: rgba(255,255,255,.1); border-radius: 12px; padding: 8px 12px; }
+.extra { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+.back { font-size: clamp(18px, 4.6vw, 26px); color: var(--ink); margin: 6px 0 0; transition: filter .25s, opacity .25s; }
+.card:not(.revealed) .back { filter: blur(9px); opacity: .55; }
+.tap { margin: 18px 0 0; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+.card.revealed .tap, .card.no-back .tap { visibility: hidden; }
+.link { display: inline-block; margin-top: 8px; color: #1b1526; background: #ffb86b; padding: 10px 16px; border-radius: 999px;
+  font-weight: 700; text-decoration: none; }
+.link:empty { display: none; }
+
+.actions { position: absolute; right: 14px; bottom: 96px; display: flex; flex-direction: column; gap: 14px; }
+.act { width: 50px; height: 50px; border-radius: 50%; border: 0; background: rgba(0,0,0,.28); color: var(--ink);
+  font-size: 22px; cursor: pointer; backdrop-filter: blur(6px); }
+.act.on { color: #ff5d8f; }
+.act:active { transform: scale(.92); }
+.count { position: absolute; left: 24px; bottom: 64px; font-size: 12px; color: var(--muted); }
+
+.hint { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,.55); padding: 8px 14px;
+  border-radius: 999px; font-size: 13px; color: var(--muted); z-index: 9; transition: opacity .6s; pointer-events: none; white-space: nowrap; }
+.hint.gone { opacity: 0; }
+.empty { height: 100dvh; display: grid; place-items: center; text-align: center; padding: 24px; color: var(--muted); }
+
+/* card colour themes by type */
+.t-vocab     { background: radial-gradient(120% 90% at 10% 10%, #6d3df5 0%, #2a1a6b 55%, #14121f 100%); }
+.t-sentence  { background: radial-gradient(120% 90% at 90% 10%, #e8456b 0%, #6a1b3d 55%, #14121f 100%); }
+.t-conj      { background: radial-gradient(120% 90% at 10% 90%, #0f9d8a 0%, #0c4a49 55%, #14121f 100%); }
+.t-transform { background: radial-gradient(120% 90% at 90% 90%, #f28c28 0%, #6b3612 55%, #14121f 100%); }
+.t-table     { background: radial-gradient(120% 90% at 50% 0%, #2d7ff9 0%, #173a73 55%, #14121f 100%); }
+.t-rule      { background: radial-gradient(120% 90% at 50% 100%, #6b7280 0%, #2b2f3a 55%, #14121f 100%); }
+.t-exercise  { background: radial-gradient(120% 90% at 0% 50%, #b5179e 0%, #4d0b45 55%, #14121f 100%); }
+.t-link      { background: radial-gradient(120% 90% at 100% 50%, #22c55e 0%, #0e4d2a 55%, #14121f 100%); }
+
+@media (max-width: 520px) {
+  .brand { display: none; }
+  select, .pill { font-size: 12px; padding: 6px 8px; max-width: 38vw; }
+  .card { padding-right: 70px; padding-left: 18px; }
+  .meta { left: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { #feed { scroll-behavior: auto; } .back { transition: none; } }

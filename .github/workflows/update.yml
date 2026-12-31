@@ -1,0 +1,73 @@
+name: Nightly update from class notes
+
+on:
+  schedule:
+    # 03:00 UTC = 10:00 PM EST (11:00 PM during daylight saving time).
+    # GitHub can start scheduled runs a few minutes late.
+    - cron: "0 3 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the class notes (markdown export of the public doc)
+        env:
+          DOC_ID: ${{ secrets.NOTES_DOC_ID }}
+        run: |
+          if [ -z "$DOC_ID" ]; then echo "Set the NOTES_DOC_ID repository secret." >&2; exit 1; fi
+          curl -fsSL --retry 3 "https://docs.google.com/document/d/${DOC_ID}/export?format=md" -o notes.md \
+            || curl -fsSL --retry 3 "https://docs.google.com/document/d/${DOC_ID}/export?format=txt" -o notes.md
+          echo "Downloaded $(wc -c < notes.md) bytes"
+
+      - name: Build the feed (lesson content only)
+        env:
+          NAME_MAP: ${{ secrets.NAME_MAP }}
+          DROP_PATTERNS: ${{ secrets.DROP_PATTERNS }}
+        run: python scripts/build_feed.py notes.md data/feed.json config.json
+
+      - name: Commit the new feed if it changed
+        run: |
+          rm -f notes.md
+          git config user.name "french-scroll-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/feed.json
+          if git diff --cached --quiet; then
+            echo "No changes in the notes today."
+          else
+            git commit -m "Update feed from class notes ($(date -u +%F))"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
