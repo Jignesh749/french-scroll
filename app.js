@@ -1,4 +1,4 @@
-/* French Scroll: a vertical, swipeable feed of cards built from the class notes. */
+/* Croissanté: a vertical, swipeable feed of cards built from the class notes. */
 (() => {
   const feedEl = document.getElementById("feed");
   const modeEl = document.getElementById("mode");
@@ -166,7 +166,7 @@
     url.searchParams.set("topic", c.topicKey);
     const text = `${c.fr}${c.en ? " — " + c.en : ""}`;
     try {
-      if (navigator.share) await navigator.share({ title: "French Scroll", text, url: url.toString() });
+      if (navigator.share) await navigator.share({ title: "Croissanté", text, url: url.toString() });
       else { await navigator.clipboard.writeText(`${text}\n${url}`); toast("Link copied"); }
     } catch { /* cancelled */ }
   }
@@ -206,7 +206,7 @@
       if (p.get("mode") && [...modeEl.options].some((o) => o.value === p.get("mode"))) modeEl.value = p.get("mode");
       if (p.get("topic") && data.topics.some((t) => t.key === p.get("topic"))) topicEl.value = p.get("topic");
       const latest = data.classes[data.classes.length - 1];
-      document.title = `French Scroll · up to ${latest.label}`;
+      document.title = `Croissanté · up to ${latest.label}`;
       buildQueue();
       setTimeout(() => hintEl.classList.add("gone"), 5000);
     })

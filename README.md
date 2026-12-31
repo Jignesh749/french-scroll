@@ -1,4 +1,6 @@
-# French Scroll 🥐
+# Croissanté 🥐
+
+*Flaky French, one swipe at a time.*
 
 A TikTok-style, swipe-up feed of French flashcards built from our A1 class notes.
 Every card is one line of the notes: vocabulary, phrases, verb conjugations, grammar rules,
