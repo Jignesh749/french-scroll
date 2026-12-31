@@ -372,12 +372,37 @@ def build(md_text, cfg):
     topic_list = [{"key": t, "date": t.split("|")[0], "name": t.split("|")[1],
                    "label": f"{next(d['label'] for d in days if d['date'] == t.split('|')[0])} · {t.split('|')[1]}",
                    "cards": sum(1 for c in all_cards if c["topicKey"] == t)} for t in topics]
+    practice_cards, practice_topics = load_practice()
     return {
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "classes": days,
-        "topics": topic_list,
-        "cards": all_cards,
+        "topics": practice_topics + topic_list,
+        "cards": practice_cards + all_cards,
     }
+
+
+def load_practice(path=ROOT / "data" / "practice.json"):
+    """Hand-written Croissanté practice packs (quizzes, fill-ins, examples), kept apart from the notes."""
+    if not Path(path).exists():
+        return [], []
+    packs = json.loads(Path(path).read_text(encoding="utf-8"))["packs"]
+    cards, topics = [], []
+    for pack in packs:
+        key = f"practice|{pack['name']}"
+        for item in pack["items"]:
+            c = {"type": item["type"], "topic": pack["name"], "topicKey": key, "class": 0,
+                 "date": "practice", "dateLabel": "Practice", "emoji": pack.get("emoji", "⭐")}
+            if item["type"] == "quiz":
+                c.update(fr=item["q"], en=item.get("explain", ""), options=item["options"], answer=item["options"][0])
+            elif item["type"] == "fill":
+                c.update(fr=item["q"], en=item["answer"], full=item.get("full", ""))
+            else:
+                c.update(fr=item["fr"], en=item.get("en", ""))
+            c["id"] = card_id("practice", c["type"], c["fr"], c.get("en", ""))
+            cards.append(c)
+        topics.append({"key": key, "date": "practice", "name": pack["name"], "label": f"Practice · {pack['name']}",
+                       "cards": len(pack["items"]), "emoji": pack.get("emoji", "⭐")})
+    return cards, topics
 
 
 def main():

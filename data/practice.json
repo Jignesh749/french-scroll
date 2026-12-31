@@ -1,0 +1,185 @@
+{
+  "_note": "Croissanté practice packs. In each quiz the first option is the right one; the app shuffles them.",
+  "packs": [
+    {
+      "name": "Être & avoir", "emoji": "🧍",
+      "items": [
+        {"type": "quiz", "q": "Je ___ ingénieur.", "options": ["suis", "ai", "es", "est"], "explain": "Être for jobs, and no article: Je suis ingénieur."},
+        {"type": "quiz", "q": "Elle ___ vingt-cinq ans.", "options": ["a", "est", "as", "ai"], "explain": "Age uses avoir: elle a 25 ans (she has 25 years)."},
+        {"type": "quiz", "q": "Nous ___ canadiens.", "options": ["sommes", "avons", "êtes", "sont"], "explain": "Nationality uses être: nous sommes."},
+        {"type": "quiz", "q": "Vous ___ une voiture ?", "options": ["avez", "êtes", "avons", "as"], "explain": "To have = avoir: vous avez."},
+        {"type": "fill", "q": "Ils ___ deux enfants. (avoir)", "answer": "ont", "full": "Ils ont deux enfants."},
+        {"type": "fill", "q": "Tu ___ fatigué ? (être)", "answer": "es", "full": "Tu es fatigué ?"},
+        {"type": "example", "fr": "J'ai faim et j'ai soif.", "en": "I'm hungry and thirsty. (French says: I have hunger, I have thirst.)"},
+        {"type": "example", "fr": "Nous avons froid en hiver.", "en": "We're cold in winter."},
+        {"type": "example", "fr": "Elle est médecin et elle a deux enfants.", "en": "She's a doctor and she has two children."}
+      ]
+    },
+    {
+      "name": "Articles: un, le, du", "emoji": "📰",
+      "items": [
+        {"type": "quiz", "q": "J'ai ___ chien.", "options": ["un", "une", "le", "des"], "explain": "Chien is masculine, and it's \"a\" dog: un chien."},
+        {"type": "quiz", "q": "___ école est grande.", "options": ["L'", "La", "Le", "Une"], "explain": "Le / la become l' before a vowel: l'école."},
+        {"type": "quiz", "q": "Je voudrais ___ café, s'il vous plaît.", "options": ["un", "une", "la", "des"], "explain": "Café is masculine: un café."},
+        {"type": "quiz", "q": "J'aime ___ chocolat.", "options": ["le", "du", "un", "de"], "explain": "After aimer / adorer / détester, use le / la / les (things in general)."},
+        {"type": "quiz", "q": "Le matin, je mange ___ pain.", "options": ["du", "le", "un", "de la"], "explain": "Some bread (an amount you don't count) = du pain."},
+        {"type": "fill", "q": "Elle achète ___ pommes. (some)", "answer": "des", "full": "Elle achète des pommes."},
+        {"type": "fill", "q": "C'est ___ maison de Paul. (the)", "answer": "la", "full": "C'est la maison de Paul."},
+        {"type": "example", "fr": "Il y a un hôtel près de la gare.", "en": "There's a hotel near the station."},
+        {"type": "example", "fr": "Les enfants aiment les bonbons.", "en": "Children love sweets."}
+      ]
+    },
+    {
+      "name": "À & de + article (au, du…)", "emoji": "📍",
+      "items": [
+        {"type": "quiz", "q": "Je vais ___ cinéma.", "options": ["au", "à la", "à l'", "aux"], "explain": "Cinéma is masculine: à + le = au."},
+        {"type": "quiz", "q": "Nous allons ___ banque.", "options": ["à la", "au", "aux", "à l'"], "explain": "Banque is feminine: à la stays as two words."},
+        {"type": "quiz", "q": "Tu vas ___ hôpital ?", "options": ["à l'", "au", "à la", "aux"], "explain": "Before a vowel or silent h: à l'. Never drop the à!"},
+        {"type": "quiz", "q": "Elle parle ___ enfants.", "options": ["aux", "au", "à les", "des"], "explain": "À + les = aux."},
+        {"type": "quiz", "q": "Je viens ___ marché.", "options": ["du", "de la", "de le", "des"], "explain": "De + le = du."},
+        {"type": "fill", "q": "C'est le livre ___ professeur.", "answer": "du", "full": "C'est le livre du professeur. (the teacher's book)"},
+        {"type": "fill", "q": "Il revient ___ bibliothèque.", "answer": "de la", "full": "Il revient de la bibliothèque."},
+        {"type": "example", "fr": "Je donne les cadeaux aux enfants.", "en": "I give the presents to the children."}
+      ]
+    },
+    {
+      "name": "Present tense verbs", "emoji": "🏃",
+      "items": [
+        {"type": "quiz", "q": "Nous ___ français. (parler)", "options": ["parlons", "parlez", "parlent", "parle"], "explain": "-ER verbs: nous → -ons."},
+        {"type": "quiz", "q": "Tu ___ à quelle heure ? (finir)", "options": ["finis", "finit", "finissez", "finir"], "explain": "-IR verbs: je finis, tu finis, il finit."},
+        {"type": "quiz", "q": "Ils ___ le bus. (attendre)", "options": ["attendent", "attend", "attendons", "attendez"], "explain": "-RE verbs: ils → -ent."},
+        {"type": "quiz", "q": "Nous ___ du riz. (manger)", "options": ["mangeons", "mangons", "mangez", "mange"], "explain": "-GER verbs keep an e with nous: mangeons."},
+        {"type": "quiz", "q": "J'___ des fruits. (acheter)", "options": ["achète", "achete", "achètes", "achetons"], "explain": "Acheter takes è with je, tu, il, ils."},
+        {"type": "quiz", "q": "Tu ___ le dîner ? (préparer)", "options": ["prépares", "prépare", "préparez", "préparer"], "explain": "With tu, -ER verbs always end in -es."},
+        {"type": "fill", "q": "Vous ___ ici ? (habiter)", "answer": "habitez", "full": "Vous habitez ici ?"},
+        {"type": "fill", "q": "Je ___ au travail. (aller)", "answer": "vais", "full": "Je vais au travail."},
+        {"type": "fill", "q": "Qu'est-ce que tu ___ ce soir ? (faire)", "answer": "fais", "full": "Qu'est-ce que tu fais ce soir ?"},
+        {"type": "example", "fr": "Ils viennent de Montréal.", "en": "They come from Montreal."}
+      ]
+    },
+    {
+      "name": "Negation", "emoji": "🚫",
+      "items": [
+        {"type": "quiz", "q": "Je ne parle ___ espagnol.", "options": ["pas", "rien", "de", "plus"], "explain": "Ne… pas goes around the verb."},
+        {"type": "quiz", "q": "J'ai une voiture. → Je n'ai pas ___ voiture.", "options": ["de", "une", "la", "du"], "explain": "After a negative, un / une / des become de."},
+        {"type": "quiz", "q": "Il boit du café. → Il ne boit pas ___ café.", "options": ["de", "du", "le", "un"], "explain": "Du / de la also become de after a negative."},
+        {"type": "quiz", "q": "Which sentence is correct?", "options": ["Je n'habite pas à Paris.", "Je ne habite pas à Paris.", "Je n'habite à pas Paris.", "Je habite pas à Paris."], "explain": "Ne → n' before a vowel, and pas comes right after the verb."},
+        {"type": "quiz", "q": "C'est un chat ? — Non, ce n'est pas ___ chat.", "options": ["un", "de", "du", "le"], "explain": "With être, the article doesn't change."},
+        {"type": "fill", "q": "Je ___ vais pas au travail demain.", "answer": "ne", "full": "Je ne vais pas au travail demain."},
+        {"type": "fill", "q": "Nous n'avons pas ___ enfants.", "answer": "d'", "full": "Nous n'avons pas d'enfants."},
+        {"type": "example", "fr": "Je ne mange jamais de viande.", "en": "I never eat meat. (ne… jamais = never)"},
+        {"type": "example", "fr": "Il n'y a pas de bus le dimanche.", "en": "There's no bus on Sundays."}
+      ]
+    },
+    {
+      "name": "Asking questions", "emoji": "❓",
+      "items": [
+        {"type": "quiz", "q": "___ habites-tu ? — À Toronto.", "options": ["Où", "Quand", "Qui", "Combien"], "explain": "Où = where (with an accent; ou = or)."},
+        {"type": "quiz", "q": "___ est-ce que tu apprends le français ? — Pour le travail.", "options": ["Pourquoi", "Comment", "Où", "Qui"], "explain": "Pourquoi = why. Answer with parce que or pour."},
+        {"type": "quiz", "q": "___ achète les robes ? — La femme.", "options": ["Qui", "Que", "Quoi", "Où"], "explain": "A person does the action → qui + verb."},
+        {"type": "quiz", "q": "___ de frères as-tu ?", "options": ["Combien", "Comment", "Quel", "Pourquoi"], "explain": "How many = combien de."},
+        {"type": "quiz", "q": "Elle parle anglais. → Inversion?", "options": ["Parle-t-elle anglais ?", "Parle-elle anglais ?", "Elle-parle anglais ?", "Parlez-elle anglais ?"], "explain": "Add -t- between two vowels: parle-t-elle."},
+        {"type": "fill", "q": "___-ce que vous habitez au Canada ?", "answer": "Est", "full": "Est-ce que vous habitez au Canada ?"},
+        {"type": "example", "fr": "Comment vas-tu au bureau ? — En bus.", "en": "How do you get to the office? — By bus."},
+        {"type": "example", "fr": "Qu'est-ce que tu fais le weekend ?", "en": "What do you do at the weekend?"}
+      ]
+    },
+    {
+      "name": "Futur proche", "emoji": "🔮",
+      "items": [
+        {"type": "quiz", "q": "Demain, je ___ travailler.", "options": ["vais", "va", "allons", "vas"], "explain": "Aller + infinitive: je vais travailler."},
+        {"type": "quiz", "q": "Nous ___ visiter Québec.", "options": ["allons", "allez", "vont", "vais"], "explain": "Aller with nous: allons."},
+        {"type": "quiz", "q": "Which sentence is correct?", "options": ["Je vais me coucher tôt.", "Je me vais coucher tôt.", "Je vais coucher me tôt.", "Je vais à me coucher tôt."], "explain": "The reflexive pronoun stays with its own verb: me coucher."},
+        {"type": "quiz", "q": "Make it negative: Je vais sortir.", "options": ["Je ne vais pas sortir.", "Je ne vais sortir pas.", "Je ne pas vais sortir.", "Je vais ne sortir pas."], "explain": "Ne… pas goes around aller."},
+        {"type": "fill", "q": "Ils ___ regarder un film ce soir.", "answer": "vont", "full": "Ils vont regarder un film ce soir."},
+        {"type": "example", "fr": "Ce weekend, je vais faire les courses.", "en": "This weekend, I'm going to do the shopping."},
+        {"type": "example", "fr": "Qu'est-ce que tu vas faire demain ?", "en": "What are you going to do tomorrow?"}
+      ]
+    },
+    {
+      "name": "Comparisons", "emoji": "⚖️",
+      "items": [
+        {"type": "quiz", "q": "Toronto est ___ grand que Montréal. (more)", "options": ["plus", "moins", "aussi", "très"], "explain": "More … than = plus … que."},
+        {"type": "quiz", "q": "Le café est ___ que le thé. (better)", "options": ["meilleur", "plus bon", "mieux", "plus meilleur"], "explain": "Good → better is meilleur, never plus bon."},
+        {"type": "quiz", "q": "C'est ___ restaurant de la ville. (the best)", "options": ["le meilleur", "le plus meilleur", "le plus bon", "meilleur"], "explain": "The best = le meilleur. Meilleur already means \"more good\"."},
+        {"type": "quiz", "q": "Le bus est ___ cher que le taxi. (less)", "options": ["moins", "plus", "aussi", "pire"], "explain": "Less … than = moins … que."},
+        {"type": "fill", "q": "Mon frère est aussi grand ___ moi.", "answer": "que", "full": "Mon frère est aussi grand que moi."},
+        {"type": "example", "fr": "L'hiver est plus froid au Canada qu'en Inde.", "en": "Winter is colder in Canada than in India."},
+        {"type": "example", "fr": "C'est la plus belle saison de l'année.", "en": "It's the most beautiful season of the year."}
+      ]
+    },
+    {
+      "name": "Adjectives", "emoji": "🎨",
+      "items": [
+        {"type": "quiz", "q": "une fille ___ (intelligent)", "options": ["intelligente", "intelligent", "intelligents", "intelligentes"], "explain": "Feminine singular: add -e."},
+        {"type": "quiz", "q": "un ___ homme (beau)", "options": ["bel", "beau", "belle", "beaux"], "explain": "Before a masculine noun starting with a vowel: bel."},
+        {"type": "quiz", "q": "C'est une ___ maison. (nouveau)", "options": ["nouvelle", "nouveau", "nouvel", "nouvelles"], "explain": "Feminine of nouveau is nouvelle."},
+        {"type": "quiz", "q": "Ils sont ___. (heureux)", "options": ["heureux", "heureuse", "heureuses", "heureuxs"], "explain": "Words ending in -x don't change in the masculine plural."},
+        {"type": "quiz", "q": "a red car", "options": ["une voiture rouge", "une rouge voiture", "un rouge voiture", "une voiture rouges"], "explain": "Most adjectives go after the noun in French."},
+        {"type": "fill", "q": "Les filles sont très ___. (gentil)", "answer": "gentilles", "full": "Les filles sont très gentilles."},
+        {"type": "example", "fr": "C'est un petit appartement, mais il est très propre.", "en": "It's a small apartment, but it's very clean."}
+      ]
+    },
+    {
+      "name": "Places & directions", "emoji": "🧭",
+      "items": [
+        {"type": "quiz", "q": "La pharmacie est ___ la banque. (next to)", "options": ["à côté de", "loin de", "sous", "entre"], "explain": "Next to = à côté de."},
+        {"type": "quiz", "q": "J'habite ___ Canada.", "options": ["au", "en", "à", "aux"], "explain": "Masculine country: au Canada."},
+        {"type": "quiz", "q": "Elle habite ___ France.", "options": ["en", "au", "à", "aux"], "explain": "Feminine country: en France."},
+        {"type": "quiz", "q": "Il travaille ___ Toronto.", "options": ["à", "en", "au", "dans"], "explain": "Cities take à."},
+        {"type": "quiz", "q": "Ils sont ___ États-Unis.", "options": ["aux", "au", "en", "à"], "explain": "Plural country: aux États-Unis."},
+        {"type": "fill", "q": "Tournez ___ droite.", "answer": "à", "full": "Tournez à droite. (Turn right.)"},
+        {"type": "example", "fr": "Le café est en face de la gare.", "en": "The café is opposite the station."},
+        {"type": "example", "fr": "Continuez tout droit, puis tournez à gauche.", "en": "Go straight on, then turn left."}
+      ]
+    },
+    {
+      "name": "Daily routine (reflexive verbs)", "emoji": "⏰",
+      "items": [
+        {"type": "quiz", "q": "Je ___ réveille à six heures.", "options": ["me", "te", "se", "nous"], "explain": "Je goes with me: je me réveille."},
+        {"type": "quiz", "q": "Nous ___ couchons tard.", "options": ["nous", "vous", "se", "me"], "explain": "Nous nous couchons: the pronoun appears twice."},
+        {"type": "quiz", "q": "Elle ___ habille.", "options": ["s'", "se", "m'", "t'"], "explain": "Se becomes s' before a vowel."},
+        {"type": "quiz", "q": "Je ___ le petit-déjeuner à sept heures.", "options": ["prends", "mange", "fais", "bois"], "explain": "Meals take prendre: je prends le petit-déjeuner."},
+        {"type": "quiz", "q": "I wake up at 5 a.m.", "options": ["Je me réveille à cinq heures du matin.", "Je réveille à cinq heure du matin.", "Je me réveille à cinq heures dans matin.", "Je me réveille à cinq heure de matin."], "explain": "Reflexive me, heures with an s, and du matin."},
+        {"type": "fill", "q": "Tu ___ lèves à quelle heure ?", "answer": "te", "full": "Tu te lèves à quelle heure ?"},
+        {"type": "example", "fr": "D'abord, je me lève. Ensuite, je me douche. Enfin, je prends le petit-déjeuner.", "en": "First I get up. Then I shower. Finally, I have breakfast."}
+      ]
+    },
+    {
+      "name": "The imperative", "emoji": "📣",
+      "items": [
+        {"type": "quiz", "q": "(tu, parler) ___ plus lentement !", "options": ["Parle", "Parles", "Parlez", "Parlons"], "explain": "With tu, -ER verbs drop the s in the imperative."},
+        {"type": "quiz", "q": "(vous, écouter) ___ !", "options": ["Écoutez", "Écoute", "Écoutons", "Écoutes"], "explain": "Vous form: écoutez."},
+        {"type": "quiz", "q": "(nous, partir) ___ !", "options": ["Partons", "Partez", "Pars", "Partent"], "explain": "Nous form = let's: partons."},
+        {"type": "quiz", "q": "(tu, se lever) ___ !", "options": ["Lève-toi", "Te lève", "Lève-te", "Lèves-toi"], "explain": "Reflexive imperative: verb-toi."},
+        {"type": "quiz", "q": "(vous, être) ___ à l'heure !", "options": ["Soyez", "Êtes", "Soyons", "Sois"], "explain": "Être is irregular: sois, soyons, soyez."},
+        {"type": "example", "fr": "Ne parle pas en anglais, parle en français !", "en": "Don't speak English, speak French!"}
+      ]
+    },
+    {
+      "name": "Numbers, dates & time", "emoji": "🔢",
+      "items": [
+        {"type": "quiz", "q": "70 = ?", "options": ["soixante-dix", "septante", "sept-dix", "soixante-onze"], "explain": "70 = 60 + 10 (septante is used in Belgium and Switzerland)."},
+        {"type": "quiz", "q": "80 = ?", "options": ["quatre-vingts", "huitante", "quatre-vingt-dix", "soixante-vingt"], "explain": "80 = 4 × 20."},
+        {"type": "quiz", "q": "95 = ?", "options": ["quatre-vingt-quinze", "quatre-vingt-cinq", "soixante-quinze", "quatre-vingts-quinze"], "explain": "4 × 20 + 15. The s of vingts drops when another number follows."},
+        {"type": "quiz", "q": "It's 7:30.", "options": ["Il est sept heures et demie.", "Il est demi sept heures.", "Il est sept et demie heures.", "Il est sept heures demi."], "explain": "Half past = et demie."},
+        {"type": "quiz", "q": "the 14th of July", "options": ["le 14 juillet", "le juillet 14", "la 14 juillet", "14 de juillet"], "explain": "Dates: le + number + month, months in lowercase."},
+        {"type": "fill", "q": "J'ai vingt-huit ___.", "answer": "ans", "full": "J'ai vingt-huit ans."},
+        {"type": "example", "fr": "Il est midi et quart.", "en": "It's a quarter past twelve."},
+        {"type": "example", "fr": "Le cours commence à huit heures et demie.", "en": "The class starts at half past eight."}
+      ]
+    },
+    {
+      "name": "Restaurant & shopping", "emoji": "🛒",
+      "items": [
+        {"type": "quiz", "q": "The polite way to order:", "options": ["Je voudrais un café, s'il vous plaît.", "Je veux café.", "Donne-moi un café.", "Un café, toi."], "explain": "Je voudrais = I would like."},
+        {"type": "quiz", "q": "How much is it?", "options": ["Ça coûte combien ?", "Combien ça ?", "C'est quel combien ?", "Combien de coûte ?"], "explain": "Also: Ça fait combien ?"},
+        {"type": "quiz", "q": "un kilo ___ pommes", "options": ["de", "des", "du", "les"], "explain": "After a quantity, just de: un kilo de, une bouteille de."},
+        {"type": "quiz", "q": "Je paie ___ carte.", "options": ["par", "en", "avec", "à"], "explain": "By card = par carte. In cash = en espèces."},
+        {"type": "fill", "q": "L'___, s'il vous plaît.", "answer": "addition", "full": "L'addition, s'il vous plaît. (The bill, please.)"},
+        {"type": "example", "fr": "Une table pour deux personnes, s'il vous plaît.", "en": "A table for two, please."},
+        {"type": "example", "fr": "Je voudrais une bouteille d'eau et une douzaine d'œufs.", "en": "I'd like a bottle of water and a dozen eggs."}
+      ]
+    }
+  ]
+}

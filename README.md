@@ -13,6 +13,8 @@ table rows and exercises.
 - **🔀 Shuffle all**: an endless random mix of every card from every class.
 - **🆕 Latest class**: only the most recent class.
 - **📚 Topic menu**: pick any topic from any class to revise it in order.
+- **⭐ Practice packs** (top of the topic menu): 14 hand-written packs of quizzes, fill-in-the-blanks
+  and example sentences on the grammar we've covered. Edit them in `data/practice.json`.
 - **EN→FR**: show the English first and try to say the French before you tap.
 - **Double-tap** a card to save it with a ❤️. Every card gets a picture, and every 20 cards
   you get a little celebration. 🔥 counts your daily streak.

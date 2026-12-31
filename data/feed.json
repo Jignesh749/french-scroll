@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:22+00:00",
+ "generated": "2026-12-31T20:30+00:00",
  "classes": [
   {
    "class": 1,
@@ -195,6 +195,118 @@
   }
  ],
  "topics": [
+  {
+   "key": "practice|Être & avoir",
+   "date": "practice",
+   "name": "Être & avoir",
+   "label": "Practice · Être & avoir",
+   "cards": 9,
+   "emoji": "🧍"
+  },
+  {
+   "key": "practice|Articles: un, le, du",
+   "date": "practice",
+   "name": "Articles: un, le, du",
+   "label": "Practice · Articles: un, le, du",
+   "cards": 9,
+   "emoji": "📰"
+  },
+  {
+   "key": "practice|À & de + article (au, du…)",
+   "date": "practice",
+   "name": "À & de + article (au, du…)",
+   "label": "Practice · À & de + article (au, du…)",
+   "cards": 8,
+   "emoji": "📍"
+  },
+  {
+   "key": "practice|Present tense verbs",
+   "date": "practice",
+   "name": "Present tense verbs",
+   "label": "Practice · Present tense verbs",
+   "cards": 10,
+   "emoji": "🏃"
+  },
+  {
+   "key": "practice|Negation",
+   "date": "practice",
+   "name": "Negation",
+   "label": "Practice · Negation",
+   "cards": 9,
+   "emoji": "🚫"
+  },
+  {
+   "key": "practice|Asking questions",
+   "date": "practice",
+   "name": "Asking questions",
+   "label": "Practice · Asking questions",
+   "cards": 8,
+   "emoji": "❓"
+  },
+  {
+   "key": "practice|Futur proche",
+   "date": "practice",
+   "name": "Futur proche",
+   "label": "Practice · Futur proche",
+   "cards": 7,
+   "emoji": "🔮"
+  },
+  {
+   "key": "practice|Comparisons",
+   "date": "practice",
+   "name": "Comparisons",
+   "label": "Practice · Comparisons",
+   "cards": 7,
+   "emoji": "⚖️"
+  },
+  {
+   "key": "practice|Adjectives",
+   "date": "practice",
+   "name": "Adjectives",
+   "label": "Practice · Adjectives",
+   "cards": 7,
+   "emoji": "🎨"
+  },
+  {
+   "key": "practice|Places & directions",
+   "date": "practice",
+   "name": "Places & directions",
+   "label": "Practice · Places & directions",
+   "cards": 8,
+   "emoji": "🧭"
+  },
+  {
+   "key": "practice|Daily routine (reflexive verbs)",
+   "date": "practice",
+   "name": "Daily routine (reflexive verbs)",
+   "label": "Practice · Daily routine (reflexive verbs)",
+   "cards": 7,
+   "emoji": "⏰"
+  },
+  {
+   "key": "practice|The imperative",
+   "date": "practice",
+   "name": "The imperative",
+   "label": "Practice · The imperative",
+   "cards": 6,
+   "emoji": "📣"
+  },
+  {
+   "key": "practice|Numbers, dates & time",
+   "date": "practice",
+   "name": "Numbers, dates & time",
+   "label": "Practice · Numbers, dates & time",
+   "cards": 8,
+   "emoji": "🔢"
+  },
+  {
+   "key": "practice|Restaurant & shopping",
+   "date": "practice",
+   "name": "Restaurant & shopping",
+   "label": "Practice · Restaurant & shopping",
+   "cards": 7,
+   "emoji": "🛒"
+  },
   {
    "key": "2026-11-04|Vocabulary & phrases",
    "date": "2026-11-04",
@@ -561,6 +673,1814 @@
   }
  ],
  "cards": [
+  {
+   "type": "quiz",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Je ___ ingénieur.",
+   "en": "Être for jobs, and no article: Je suis ingénieur.",
+   "options": [
+    "suis",
+    "ai",
+    "es",
+    "est"
+   ],
+   "answer": "suis",
+   "id": "86d77f471c"
+  },
+  {
+   "type": "quiz",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Elle ___ vingt-cinq ans.",
+   "en": "Age uses avoir: elle a 25 ans (she has 25 years).",
+   "options": [
+    "a",
+    "est",
+    "as",
+    "ai"
+   ],
+   "answer": "a",
+   "id": "93f98a4eeb"
+  },
+  {
+   "type": "quiz",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Nous ___ canadiens.",
+   "en": "Nationality uses être: nous sommes.",
+   "options": [
+    "sommes",
+    "avons",
+    "êtes",
+    "sont"
+   ],
+   "answer": "sommes",
+   "id": "722f19d1d6"
+  },
+  {
+   "type": "quiz",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Vous ___ une voiture ?",
+   "en": "To have = avoir: vous avez.",
+   "options": [
+    "avez",
+    "êtes",
+    "avons",
+    "as"
+   ],
+   "answer": "avez",
+   "id": "717aabea2a"
+  },
+  {
+   "type": "fill",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Ils ___ deux enfants. (avoir)",
+   "en": "ont",
+   "full": "Ils ont deux enfants.",
+   "id": "c45b342868"
+  },
+  {
+   "type": "fill",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Tu ___ fatigué ? (être)",
+   "en": "es",
+   "full": "Tu es fatigué ?",
+   "id": "3088a13fed"
+  },
+  {
+   "type": "example",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "J'ai faim et j'ai soif.",
+   "en": "I'm hungry and thirsty. (French says: I have hunger, I have thirst.)",
+   "id": "83b4c846d5"
+  },
+  {
+   "type": "example",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Nous avons froid en hiver.",
+   "en": "We're cold in winter.",
+   "id": "818fdf5cb7"
+  },
+  {
+   "type": "example",
+   "topic": "Être & avoir",
+   "topicKey": "practice|Être & avoir",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧍",
+   "fr": "Elle est médecin et elle a deux enfants.",
+   "en": "She's a doctor and she has two children.",
+   "id": "abe5454bca"
+  },
+  {
+   "type": "quiz",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "J'ai ___ chien.",
+   "en": "Chien is masculine, and it's \"a\" dog: un chien.",
+   "options": [
+    "un",
+    "une",
+    "le",
+    "des"
+   ],
+   "answer": "un",
+   "id": "9d6eeda5e6"
+  },
+  {
+   "type": "quiz",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "___ école est grande.",
+   "en": "Le / la become l' before a vowel: l'école.",
+   "options": [
+    "L'",
+    "La",
+    "Le",
+    "Une"
+   ],
+   "answer": "L'",
+   "id": "ee36d14e83"
+  },
+  {
+   "type": "quiz",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "Je voudrais ___ café, s'il vous plaît.",
+   "en": "Café is masculine: un café.",
+   "options": [
+    "un",
+    "une",
+    "la",
+    "des"
+   ],
+   "answer": "un",
+   "id": "15ec87a05a"
+  },
+  {
+   "type": "quiz",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "J'aime ___ chocolat.",
+   "en": "After aimer / adorer / détester, use le / la / les (things in general).",
+   "options": [
+    "le",
+    "du",
+    "un",
+    "de"
+   ],
+   "answer": "le",
+   "id": "1a63f82322"
+  },
+  {
+   "type": "quiz",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "Le matin, je mange ___ pain.",
+   "en": "Some bread (an amount you don't count) = du pain.",
+   "options": [
+    "du",
+    "le",
+    "un",
+    "de la"
+   ],
+   "answer": "du",
+   "id": "a89268d717"
+  },
+  {
+   "type": "fill",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "Elle achète ___ pommes. (some)",
+   "en": "des",
+   "full": "Elle achète des pommes.",
+   "id": "c9928577ed"
+  },
+  {
+   "type": "fill",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "C'est ___ maison de Paul. (the)",
+   "en": "la",
+   "full": "C'est la maison de Paul.",
+   "id": "37a864f363"
+  },
+  {
+   "type": "example",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "Il y a un hôtel près de la gare.",
+   "en": "There's a hotel near the station.",
+   "id": "1308881fd9"
+  },
+  {
+   "type": "example",
+   "topic": "Articles: un, le, du",
+   "topicKey": "practice|Articles: un, le, du",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📰",
+   "fr": "Les enfants aiment les bonbons.",
+   "en": "Children love sweets.",
+   "id": "8080396ee0"
+  },
+  {
+   "type": "quiz",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Je vais ___ cinéma.",
+   "en": "Cinéma is masculine: à + le = au.",
+   "options": [
+    "au",
+    "à la",
+    "à l'",
+    "aux"
+   ],
+   "answer": "au",
+   "id": "645729354a"
+  },
+  {
+   "type": "quiz",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Nous allons ___ banque.",
+   "en": "Banque is feminine: à la stays as two words.",
+   "options": [
+    "à la",
+    "au",
+    "aux",
+    "à l'"
+   ],
+   "answer": "à la",
+   "id": "08de04aa61"
+  },
+  {
+   "type": "quiz",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Tu vas ___ hôpital ?",
+   "en": "Before a vowel or silent h: à l'. Never drop the à!",
+   "options": [
+    "à l'",
+    "au",
+    "à la",
+    "aux"
+   ],
+   "answer": "à l'",
+   "id": "d0759ac39a"
+  },
+  {
+   "type": "quiz",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Elle parle ___ enfants.",
+   "en": "À + les = aux.",
+   "options": [
+    "aux",
+    "au",
+    "à les",
+    "des"
+   ],
+   "answer": "aux",
+   "id": "a7dbe4ec62"
+  },
+  {
+   "type": "quiz",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Je viens ___ marché.",
+   "en": "De + le = du.",
+   "options": [
+    "du",
+    "de la",
+    "de le",
+    "des"
+   ],
+   "answer": "du",
+   "id": "c09e130ada"
+  },
+  {
+   "type": "fill",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "C'est le livre ___ professeur.",
+   "en": "du",
+   "full": "C'est le livre du professeur. (the teacher's book)",
+   "id": "c8fe510d55"
+  },
+  {
+   "type": "fill",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Il revient ___ bibliothèque.",
+   "en": "de la",
+   "full": "Il revient de la bibliothèque.",
+   "id": "da8b374156"
+  },
+  {
+   "type": "example",
+   "topic": "À & de + article (au, du…)",
+   "topicKey": "practice|À & de + article (au, du…)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📍",
+   "fr": "Je donne les cadeaux aux enfants.",
+   "en": "I give the presents to the children.",
+   "id": "b20abcc61c"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Nous ___ français. (parler)",
+   "en": "-ER verbs: nous → -ons.",
+   "options": [
+    "parlons",
+    "parlez",
+    "parlent",
+    "parle"
+   ],
+   "answer": "parlons",
+   "id": "2109df1608"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Tu ___ à quelle heure ? (finir)",
+   "en": "-IR verbs: je finis, tu finis, il finit.",
+   "options": [
+    "finis",
+    "finit",
+    "finissez",
+    "finir"
+   ],
+   "answer": "finis",
+   "id": "6c7d147448"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Ils ___ le bus. (attendre)",
+   "en": "-RE verbs: ils → -ent.",
+   "options": [
+    "attendent",
+    "attend",
+    "attendons",
+    "attendez"
+   ],
+   "answer": "attendent",
+   "id": "e8988416c4"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Nous ___ du riz. (manger)",
+   "en": "-GER verbs keep an e with nous: mangeons.",
+   "options": [
+    "mangeons",
+    "mangons",
+    "mangez",
+    "mange"
+   ],
+   "answer": "mangeons",
+   "id": "62be5ba591"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "J'___ des fruits. (acheter)",
+   "en": "Acheter takes è with je, tu, il, ils.",
+   "options": [
+    "achète",
+    "achete",
+    "achètes",
+    "achetons"
+   ],
+   "answer": "achète",
+   "id": "4cbca0147b"
+  },
+  {
+   "type": "quiz",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Tu ___ le dîner ? (préparer)",
+   "en": "With tu, -ER verbs always end in -es.",
+   "options": [
+    "prépares",
+    "prépare",
+    "préparez",
+    "préparer"
+   ],
+   "answer": "prépares",
+   "id": "d06b62be68"
+  },
+  {
+   "type": "fill",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Vous ___ ici ? (habiter)",
+   "en": "habitez",
+   "full": "Vous habitez ici ?",
+   "id": "03c7d02eb3"
+  },
+  {
+   "type": "fill",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Je ___ au travail. (aller)",
+   "en": "vais",
+   "full": "Je vais au travail.",
+   "id": "ea64364314"
+  },
+  {
+   "type": "fill",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Qu'est-ce que tu ___ ce soir ? (faire)",
+   "en": "fais",
+   "full": "Qu'est-ce que tu fais ce soir ?",
+   "id": "565bd555a5"
+  },
+  {
+   "type": "example",
+   "topic": "Present tense verbs",
+   "topicKey": "practice|Present tense verbs",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🏃",
+   "fr": "Ils viennent de Montréal.",
+   "en": "They come from Montreal.",
+   "id": "e090898b75"
+  },
+  {
+   "type": "quiz",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Je ne parle ___ espagnol.",
+   "en": "Ne… pas goes around the verb.",
+   "options": [
+    "pas",
+    "rien",
+    "de",
+    "plus"
+   ],
+   "answer": "pas",
+   "id": "dc2b398084"
+  },
+  {
+   "type": "quiz",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "J'ai une voiture. → Je n'ai pas ___ voiture.",
+   "en": "After a negative, un / une / des become de.",
+   "options": [
+    "de",
+    "une",
+    "la",
+    "du"
+   ],
+   "answer": "de",
+   "id": "e48e3d6073"
+  },
+  {
+   "type": "quiz",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Il boit du café. → Il ne boit pas ___ café.",
+   "en": "Du / de la also become de after a negative.",
+   "options": [
+    "de",
+    "du",
+    "le",
+    "un"
+   ],
+   "answer": "de",
+   "id": "965f488920"
+  },
+  {
+   "type": "quiz",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Which sentence is correct?",
+   "en": "Ne → n' before a vowel, and pas comes right after the verb.",
+   "options": [
+    "Je n'habite pas à Paris.",
+    "Je ne habite pas à Paris.",
+    "Je n'habite à pas Paris.",
+    "Je habite pas à Paris."
+   ],
+   "answer": "Je n'habite pas à Paris.",
+   "id": "24dcfdbc02"
+  },
+  {
+   "type": "quiz",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "C'est un chat ? — Non, ce n'est pas ___ chat.",
+   "en": "With être, the article doesn't change.",
+   "options": [
+    "un",
+    "de",
+    "du",
+    "le"
+   ],
+   "answer": "un",
+   "id": "7efe161642"
+  },
+  {
+   "type": "fill",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Je ___ vais pas au travail demain.",
+   "en": "ne",
+   "full": "Je ne vais pas au travail demain.",
+   "id": "3ef7e6b246"
+  },
+  {
+   "type": "fill",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Nous n'avons pas ___ enfants.",
+   "en": "d'",
+   "full": "Nous n'avons pas d'enfants.",
+   "id": "d735b591f9"
+  },
+  {
+   "type": "example",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Je ne mange jamais de viande.",
+   "en": "I never eat meat. (ne… jamais = never)",
+   "id": "c4c7c64328"
+  },
+  {
+   "type": "example",
+   "topic": "Negation",
+   "topicKey": "practice|Negation",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🚫",
+   "fr": "Il n'y a pas de bus le dimanche.",
+   "en": "There's no bus on Sundays.",
+   "id": "afb03e5f20"
+  },
+  {
+   "type": "quiz",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "___ habites-tu ? — À Toronto.",
+   "en": "Où = where (with an accent; ou = or).",
+   "options": [
+    "Où",
+    "Quand",
+    "Qui",
+    "Combien"
+   ],
+   "answer": "Où",
+   "id": "b8699a7d6d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "___ est-ce que tu apprends le français ? — Pour le travail.",
+   "en": "Pourquoi = why. Answer with parce que or pour.",
+   "options": [
+    "Pourquoi",
+    "Comment",
+    "Où",
+    "Qui"
+   ],
+   "answer": "Pourquoi",
+   "id": "c82b64380f"
+  },
+  {
+   "type": "quiz",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "___ achète les robes ? — La femme.",
+   "en": "A person does the action → qui + verb.",
+   "options": [
+    "Qui",
+    "Que",
+    "Quoi",
+    "Où"
+   ],
+   "answer": "Qui",
+   "id": "acb033e9bd"
+  },
+  {
+   "type": "quiz",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "___ de frères as-tu ?",
+   "en": "How many = combien de.",
+   "options": [
+    "Combien",
+    "Comment",
+    "Quel",
+    "Pourquoi"
+   ],
+   "answer": "Combien",
+   "id": "74e0d5a53c"
+  },
+  {
+   "type": "quiz",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "Elle parle anglais. → Inversion?",
+   "en": "Add -t- between two vowels: parle-t-elle.",
+   "options": [
+    "Parle-t-elle anglais ?",
+    "Parle-elle anglais ?",
+    "Elle-parle anglais ?",
+    "Parlez-elle anglais ?"
+   ],
+   "answer": "Parle-t-elle anglais ?",
+   "id": "f52bfe5c5a"
+  },
+  {
+   "type": "fill",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "___-ce que vous habitez au Canada ?",
+   "en": "Est",
+   "full": "Est-ce que vous habitez au Canada ?",
+   "id": "0493fea2d1"
+  },
+  {
+   "type": "example",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "Comment vas-tu au bureau ? — En bus.",
+   "en": "How do you get to the office? — By bus.",
+   "id": "0a8e43219b"
+  },
+  {
+   "type": "example",
+   "topic": "Asking questions",
+   "topicKey": "practice|Asking questions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "❓",
+   "fr": "Qu'est-ce que tu fais le weekend ?",
+   "en": "What do you do at the weekend?",
+   "id": "e5a95a31f0"
+  },
+  {
+   "type": "quiz",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Demain, je ___ travailler.",
+   "en": "Aller + infinitive: je vais travailler.",
+   "options": [
+    "vais",
+    "va",
+    "allons",
+    "vas"
+   ],
+   "answer": "vais",
+   "id": "c07e88898d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Nous ___ visiter Québec.",
+   "en": "Aller with nous: allons.",
+   "options": [
+    "allons",
+    "allez",
+    "vont",
+    "vais"
+   ],
+   "answer": "allons",
+   "id": "d0b5989a75"
+  },
+  {
+   "type": "quiz",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Which sentence is correct?",
+   "en": "The reflexive pronoun stays with its own verb: me coucher.",
+   "options": [
+    "Je vais me coucher tôt.",
+    "Je me vais coucher tôt.",
+    "Je vais coucher me tôt.",
+    "Je vais à me coucher tôt."
+   ],
+   "answer": "Je vais me coucher tôt.",
+   "id": "0f25ac0807"
+  },
+  {
+   "type": "quiz",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Make it negative: Je vais sortir.",
+   "en": "Ne… pas goes around aller.",
+   "options": [
+    "Je ne vais pas sortir.",
+    "Je ne vais sortir pas.",
+    "Je ne pas vais sortir.",
+    "Je vais ne sortir pas."
+   ],
+   "answer": "Je ne vais pas sortir.",
+   "id": "bdf404c72a"
+  },
+  {
+   "type": "fill",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Ils ___ regarder un film ce soir.",
+   "en": "vont",
+   "full": "Ils vont regarder un film ce soir.",
+   "id": "d96365360d"
+  },
+  {
+   "type": "example",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Ce weekend, je vais faire les courses.",
+   "en": "This weekend, I'm going to do the shopping.",
+   "id": "a2f478f334"
+  },
+  {
+   "type": "example",
+   "topic": "Futur proche",
+   "topicKey": "practice|Futur proche",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔮",
+   "fr": "Qu'est-ce que tu vas faire demain ?",
+   "en": "What are you going to do tomorrow?",
+   "id": "d9df8ffff9"
+  },
+  {
+   "type": "quiz",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "Toronto est ___ grand que Montréal. (more)",
+   "en": "More … than = plus … que.",
+   "options": [
+    "plus",
+    "moins",
+    "aussi",
+    "très"
+   ],
+   "answer": "plus",
+   "id": "e65e08b8a2"
+  },
+  {
+   "type": "quiz",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "Le café est ___ que le thé. (better)",
+   "en": "Good → better is meilleur, never plus bon.",
+   "options": [
+    "meilleur",
+    "plus bon",
+    "mieux",
+    "plus meilleur"
+   ],
+   "answer": "meilleur",
+   "id": "c8df227199"
+  },
+  {
+   "type": "quiz",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "C'est ___ restaurant de la ville. (the best)",
+   "en": "The best = le meilleur. Meilleur already means \"more good\".",
+   "options": [
+    "le meilleur",
+    "le plus meilleur",
+    "le plus bon",
+    "meilleur"
+   ],
+   "answer": "le meilleur",
+   "id": "4bd5bada3d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "Le bus est ___ cher que le taxi. (less)",
+   "en": "Less … than = moins … que.",
+   "options": [
+    "moins",
+    "plus",
+    "aussi",
+    "pire"
+   ],
+   "answer": "moins",
+   "id": "f6b3da485e"
+  },
+  {
+   "type": "fill",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "Mon frère est aussi grand ___ moi.",
+   "en": "que",
+   "full": "Mon frère est aussi grand que moi.",
+   "id": "2124535852"
+  },
+  {
+   "type": "example",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "L'hiver est plus froid au Canada qu'en Inde.",
+   "en": "Winter is colder in Canada than in India.",
+   "id": "22611ac904"
+  },
+  {
+   "type": "example",
+   "topic": "Comparisons",
+   "topicKey": "practice|Comparisons",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⚖️",
+   "fr": "C'est la plus belle saison de l'année.",
+   "en": "It's the most beautiful season of the year.",
+   "id": "d2f6d8fe0d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "une fille ___ (intelligent)",
+   "en": "Feminine singular: add -e.",
+   "options": [
+    "intelligente",
+    "intelligent",
+    "intelligents",
+    "intelligentes"
+   ],
+   "answer": "intelligente",
+   "id": "8ebb674899"
+  },
+  {
+   "type": "quiz",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "un ___ homme (beau)",
+   "en": "Before a masculine noun starting with a vowel: bel.",
+   "options": [
+    "bel",
+    "beau",
+    "belle",
+    "beaux"
+   ],
+   "answer": "bel",
+   "id": "422d78c4ee"
+  },
+  {
+   "type": "quiz",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "C'est une ___ maison. (nouveau)",
+   "en": "Feminine of nouveau is nouvelle.",
+   "options": [
+    "nouvelle",
+    "nouveau",
+    "nouvel",
+    "nouvelles"
+   ],
+   "answer": "nouvelle",
+   "id": "1b38d84b53"
+  },
+  {
+   "type": "quiz",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "Ils sont ___. (heureux)",
+   "en": "Words ending in -x don't change in the masculine plural.",
+   "options": [
+    "heureux",
+    "heureuse",
+    "heureuses",
+    "heureuxs"
+   ],
+   "answer": "heureux",
+   "id": "60dff3abce"
+  },
+  {
+   "type": "quiz",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "a red car",
+   "en": "Most adjectives go after the noun in French.",
+   "options": [
+    "une voiture rouge",
+    "une rouge voiture",
+    "un rouge voiture",
+    "une voiture rouges"
+   ],
+   "answer": "une voiture rouge",
+   "id": "cdf6fc0422"
+  },
+  {
+   "type": "fill",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "Les filles sont très ___. (gentil)",
+   "en": "gentilles",
+   "full": "Les filles sont très gentilles.",
+   "id": "fd5af26b3b"
+  },
+  {
+   "type": "example",
+   "topic": "Adjectives",
+   "topicKey": "practice|Adjectives",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🎨",
+   "fr": "C'est un petit appartement, mais il est très propre.",
+   "en": "It's a small apartment, but it's very clean.",
+   "id": "7d1ddc61a0"
+  },
+  {
+   "type": "quiz",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "La pharmacie est ___ la banque. (next to)",
+   "en": "Next to = à côté de.",
+   "options": [
+    "à côté de",
+    "loin de",
+    "sous",
+    "entre"
+   ],
+   "answer": "à côté de",
+   "id": "97878a638b"
+  },
+  {
+   "type": "quiz",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "J'habite ___ Canada.",
+   "en": "Masculine country: au Canada.",
+   "options": [
+    "au",
+    "en",
+    "à",
+    "aux"
+   ],
+   "answer": "au",
+   "id": "294d15d696"
+  },
+  {
+   "type": "quiz",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Elle habite ___ France.",
+   "en": "Feminine country: en France.",
+   "options": [
+    "en",
+    "au",
+    "à",
+    "aux"
+   ],
+   "answer": "en",
+   "id": "7d15e4bb7d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Il travaille ___ Toronto.",
+   "en": "Cities take à.",
+   "options": [
+    "à",
+    "en",
+    "au",
+    "dans"
+   ],
+   "answer": "à",
+   "id": "6f55c23de2"
+  },
+  {
+   "type": "quiz",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Ils sont ___ États-Unis.",
+   "en": "Plural country: aux États-Unis.",
+   "options": [
+    "aux",
+    "au",
+    "en",
+    "à"
+   ],
+   "answer": "aux",
+   "id": "7c22872054"
+  },
+  {
+   "type": "fill",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Tournez ___ droite.",
+   "en": "à",
+   "full": "Tournez à droite. (Turn right.)",
+   "id": "d497a07ff0"
+  },
+  {
+   "type": "example",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Le café est en face de la gare.",
+   "en": "The café is opposite the station.",
+   "id": "12d0827f36"
+  },
+  {
+   "type": "example",
+   "topic": "Places & directions",
+   "topicKey": "practice|Places & directions",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🧭",
+   "fr": "Continuez tout droit, puis tournez à gauche.",
+   "en": "Go straight on, then turn left.",
+   "id": "772364aa4d"
+  },
+  {
+   "type": "quiz",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "Je ___ réveille à six heures.",
+   "en": "Je goes with me: je me réveille.",
+   "options": [
+    "me",
+    "te",
+    "se",
+    "nous"
+   ],
+   "answer": "me",
+   "id": "aaf6387b3c"
+  },
+  {
+   "type": "quiz",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "Nous ___ couchons tard.",
+   "en": "Nous nous couchons: the pronoun appears twice.",
+   "options": [
+    "nous",
+    "vous",
+    "se",
+    "me"
+   ],
+   "answer": "nous",
+   "id": "bae211c1ba"
+  },
+  {
+   "type": "quiz",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "Elle ___ habille.",
+   "en": "Se becomes s' before a vowel.",
+   "options": [
+    "s'",
+    "se",
+    "m'",
+    "t'"
+   ],
+   "answer": "s'",
+   "id": "5e26279d1b"
+  },
+  {
+   "type": "quiz",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "Je ___ le petit-déjeuner à sept heures.",
+   "en": "Meals take prendre: je prends le petit-déjeuner.",
+   "options": [
+    "prends",
+    "mange",
+    "fais",
+    "bois"
+   ],
+   "answer": "prends",
+   "id": "a8d2e048d1"
+  },
+  {
+   "type": "quiz",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "I wake up at 5 a.m.",
+   "en": "Reflexive me, heures with an s, and du matin.",
+   "options": [
+    "Je me réveille à cinq heures du matin.",
+    "Je réveille à cinq heure du matin.",
+    "Je me réveille à cinq heures dans matin.",
+    "Je me réveille à cinq heure de matin."
+   ],
+   "answer": "Je me réveille à cinq heures du matin.",
+   "id": "9f8fb3fb94"
+  },
+  {
+   "type": "fill",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "Tu ___ lèves à quelle heure ?",
+   "en": "te",
+   "full": "Tu te lèves à quelle heure ?",
+   "id": "ebaaab266d"
+  },
+  {
+   "type": "example",
+   "topic": "Daily routine (reflexive verbs)",
+   "topicKey": "practice|Daily routine (reflexive verbs)",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "⏰",
+   "fr": "D'abord, je me lève. Ensuite, je me douche. Enfin, je prends le petit-déjeuner.",
+   "en": "First I get up. Then I shower. Finally, I have breakfast.",
+   "id": "2ebe9744c0"
+  },
+  {
+   "type": "quiz",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "(tu, parler) ___ plus lentement !",
+   "en": "With tu, -ER verbs drop the s in the imperative.",
+   "options": [
+    "Parle",
+    "Parles",
+    "Parlez",
+    "Parlons"
+   ],
+   "answer": "Parle",
+   "id": "d400010f5d"
+  },
+  {
+   "type": "quiz",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "(vous, écouter) ___ !",
+   "en": "Vous form: écoutez.",
+   "options": [
+    "Écoutez",
+    "Écoute",
+    "Écoutons",
+    "Écoutes"
+   ],
+   "answer": "Écoutez",
+   "id": "a6e7116993"
+  },
+  {
+   "type": "quiz",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "(nous, partir) ___ !",
+   "en": "Nous form = let's: partons.",
+   "options": [
+    "Partons",
+    "Partez",
+    "Pars",
+    "Partent"
+   ],
+   "answer": "Partons",
+   "id": "f1998b7cea"
+  },
+  {
+   "type": "quiz",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "(tu, se lever) ___ !",
+   "en": "Reflexive imperative: verb-toi.",
+   "options": [
+    "Lève-toi",
+    "Te lève",
+    "Lève-te",
+    "Lèves-toi"
+   ],
+   "answer": "Lève-toi",
+   "id": "9fc3a7b975"
+  },
+  {
+   "type": "quiz",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "(vous, être) ___ à l'heure !",
+   "en": "Être is irregular: sois, soyons, soyez.",
+   "options": [
+    "Soyez",
+    "Êtes",
+    "Soyons",
+    "Sois"
+   ],
+   "answer": "Soyez",
+   "id": "a9c4744e72"
+  },
+  {
+   "type": "example",
+   "topic": "The imperative",
+   "topicKey": "practice|The imperative",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "📣",
+   "fr": "Ne parle pas en anglais, parle en français !",
+   "en": "Don't speak English, speak French!",
+   "id": "9403579aa8"
+  },
+  {
+   "type": "quiz",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "70 = ?",
+   "en": "70 = 60 + 10 (septante is used in Belgium and Switzerland).",
+   "options": [
+    "soixante-dix",
+    "septante",
+    "sept-dix",
+    "soixante-onze"
+   ],
+   "answer": "soixante-dix",
+   "id": "e67f99228e"
+  },
+  {
+   "type": "quiz",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "80 = ?",
+   "en": "80 = 4 × 20.",
+   "options": [
+    "quatre-vingts",
+    "huitante",
+    "quatre-vingt-dix",
+    "soixante-vingt"
+   ],
+   "answer": "quatre-vingts",
+   "id": "e48b0f5eda"
+  },
+  {
+   "type": "quiz",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "95 = ?",
+   "en": "4 × 20 + 15. The s of vingts drops when another number follows.",
+   "options": [
+    "quatre-vingt-quinze",
+    "quatre-vingt-cinq",
+    "soixante-quinze",
+    "quatre-vingts-quinze"
+   ],
+   "answer": "quatre-vingt-quinze",
+   "id": "0b7670b2e2"
+  },
+  {
+   "type": "quiz",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "It's 7:30.",
+   "en": "Half past = et demie.",
+   "options": [
+    "Il est sept heures et demie.",
+    "Il est demi sept heures.",
+    "Il est sept et demie heures.",
+    "Il est sept heures demi."
+   ],
+   "answer": "Il est sept heures et demie.",
+   "id": "5dab6f9f92"
+  },
+  {
+   "type": "quiz",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "the 14th of July",
+   "en": "Dates: le + number + month, months in lowercase.",
+   "options": [
+    "le 14 juillet",
+    "le juillet 14",
+    "la 14 juillet",
+    "14 de juillet"
+   ],
+   "answer": "le 14 juillet",
+   "id": "bfde40f971"
+  },
+  {
+   "type": "fill",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "J'ai vingt-huit ___.",
+   "en": "ans",
+   "full": "J'ai vingt-huit ans.",
+   "id": "1170234ce5"
+  },
+  {
+   "type": "example",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "Il est midi et quart.",
+   "en": "It's a quarter past twelve.",
+   "id": "2947be3de4"
+  },
+  {
+   "type": "example",
+   "topic": "Numbers, dates & time",
+   "topicKey": "practice|Numbers, dates & time",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🔢",
+   "fr": "Le cours commence à huit heures et demie.",
+   "en": "The class starts at half past eight.",
+   "id": "f58db0ef1f"
+  },
+  {
+   "type": "quiz",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "The polite way to order:",
+   "en": "Je voudrais = I would like.",
+   "options": [
+    "Je voudrais un café, s'il vous plaît.",
+    "Je veux café.",
+    "Donne-moi un café.",
+    "Un café, toi."
+   ],
+   "answer": "Je voudrais un café, s'il vous plaît.",
+   "id": "7a20e1e588"
+  },
+  {
+   "type": "quiz",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "How much is it?",
+   "en": "Also: Ça fait combien ?",
+   "options": [
+    "Ça coûte combien ?",
+    "Combien ça ?",
+    "C'est quel combien ?",
+    "Combien de coûte ?"
+   ],
+   "answer": "Ça coûte combien ?",
+   "id": "8214c8a418"
+  },
+  {
+   "type": "quiz",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "un kilo ___ pommes",
+   "en": "After a quantity, just de: un kilo de, une bouteille de.",
+   "options": [
+    "de",
+    "des",
+    "du",
+    "les"
+   ],
+   "answer": "de",
+   "id": "b4cc76f24c"
+  },
+  {
+   "type": "quiz",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "Je paie ___ carte.",
+   "en": "By card = par carte. In cash = en espèces.",
+   "options": [
+    "par",
+    "en",
+    "avec",
+    "à"
+   ],
+   "answer": "par",
+   "id": "09c65547b2"
+  },
+  {
+   "type": "fill",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "L'___, s'il vous plaît.",
+   "en": "addition",
+   "full": "L'addition, s'il vous plaît. (The bill, please.)",
+   "id": "91c06bf332"
+  },
+  {
+   "type": "example",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "Une table pour deux personnes, s'il vous plaît.",
+   "en": "A table for two, please.",
+   "id": "e4b7a728af"
+  },
+  {
+   "type": "example",
+   "topic": "Restaurant & shopping",
+   "topicKey": "practice|Restaurant & shopping",
+   "class": 0,
+   "date": "practice",
+   "dateLabel": "Practice",
+   "emoji": "🛒",
+   "fr": "Je voudrais une bouteille d'eau et une douzaine d'œufs.",
+   "en": "I'd like a bottle of water and a dozen eggs.",
+   "id": "a45ceeaa95"
+  },
   {
    "type": "vocab",
    "fr": "A",

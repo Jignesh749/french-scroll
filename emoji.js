@@ -69,13 +69,14 @@ window.CardArt = (() => {
   for (const k of Object.keys(WORDS)) { const n = norm(k); if (n !== k) { WORDS[n] = WORDS[k]; delete WORDS[k]; } }
   const keys = Object.keys(WORDS).sort((a, b) => b.length - a.length); // longest phrase first ("pomme de terre" before "pomme")
 
-  function pick(card) {
+  function pick(card, fallback) {
     for (const text of [card.en, card.fr]) {
       const t = ` ${norm(text).replace(/[^a-z ]/g, " ")} `;
       for (const k of keys) {
         if (t.includes(` ${k} `) || t.includes(` ${k}s `) || t.includes(` ${k}es `)) return WORDS[k];
       }
     }
+    if (fallback) return fallback;
     for (const [re, e] of TOPICS) if (re.test(card.topic || "")) return e;
     return TYPES[card.type] || "✨";
   }
