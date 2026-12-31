@@ -14,6 +14,8 @@ table rows and exercises.
 - **🆕 Latest class**: only the most recent class.
 - **📚 Topic menu**: pick any topic from any class to revise it in order.
 - **EN→FR**: show the English first and try to say the French before you tap.
+- **Double-tap** a card to save it with a ❤️. Every card gets a picture, and every 20 cards
+  you get a little celebration. 🔥 counts your daily streak.
 - **🔊** reads the card aloud in French. **♡** saves it to *❤️ Saved* (on this device only).
   **↗** shares a link to that topic.
 

@@ -30,12 +30,16 @@
 
   <main id="feed" aria-live="polite"></main>
 
+  <div id="stats" class="stats" aria-live="polite"></div>
+  <div id="fx" aria-hidden="true"></div>
   <div id="hint" class="hint">Swipe up for the next card · tap a card to reveal</div>
 
   <template id="cardTpl">
     <article class="card" tabindex="0">
+      <div class="floats" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
       <div class="meta"><span class="date"></span><span class="topicName"></span><span class="kind"></span></div>
       <div class="body">
+        <div class="sticker" aria-hidden="true"></div>
         <p class="front"></p>
         <ul class="forms"></ul>
         <p class="extra"></p>
@@ -52,6 +56,7 @@
     </article>
   </template>
 
+  <script src="emoji.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

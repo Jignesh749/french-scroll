@@ -103,6 +103,60 @@
     }
   }, { root: feedEl, rootMargin: "200% 0px" });
 
+  // ---- motion & motivation ----
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fx = document.getElementById("fx");
+  const statsEl = document.getElementById("stats");
+  const today = new Date().toLocaleDateString("en-CA");
+  let stats = store.get("fs.stats", { day: today, count: 0, streak: 0, last: null });
+  if (stats.day !== today) {
+    const y = new Date(Date.now() - 864e5).toLocaleDateString("en-CA");
+    stats = { day: today, count: 0, streak: stats.last === y ? stats.streak : 0, last: stats.last };
+  }
+  const paintStats = () => { statsEl.textContent = `🔥 ${stats.streak} day${stats.streak === 1 ? "" : "s"} · 📚 ${stats.count} today`; };
+  paintStats();
+
+  const seenObserver = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) { e.target.classList.remove("in"); continue; }
+      e.target.classList.add("in");
+      if (e.target.dataset.seen) continue;
+      e.target.dataset.seen = "1";
+      if (stats.last !== today) { stats.streak += 1; stats.last = today; }
+      stats.count += 1;
+      store.set("fs.stats", stats); paintStats();
+      if (stats.count % 20 === 0) confetti(`${stats.count} cards today! Bravo !`);
+    }
+  }, { root: feedEl, threshold: 0.6 });
+
+  function burst(card, ev) {
+    if (reduceMotion) return;
+    const h = document.createElement("div");
+    h.className = "burst"; h.textContent = "♥";
+    const r = card.getBoundingClientRect();
+    h.style.left = `${ev ? ev.clientX - r.left : r.width / 2}px`;
+    h.style.top = `${ev ? ev.clientY - r.top : r.height / 2}px`;
+    card.appendChild(h);
+    setTimeout(() => h.remove(), 900);
+  }
+
+  function confetti(msg) {
+    toast(msg);
+    if (reduceMotion) return;
+    const bits = ["🥐", "🇫🇷", "✨", "🎉", "⭐", "💙", "❤️"];
+    for (let i = 0; i < 28; i++) {
+      const b = document.createElement("span");
+      b.className = "confetti";
+      b.textContent = bits[i % bits.length];
+      b.style.left = `${Math.random() * 100}vw`;
+      b.style.animationDelay = `${Math.random() * 0.4}s`;
+      b.style.animationDuration = `${1.4 + Math.random() * 1}s`;
+      b.style.setProperty("--spin", `${(Math.random() * 2 - 1) * 540}deg`);
+      fx.appendChild(b);
+      setTimeout(() => b.remove(), 2600);
+    }
+  }
+
   function makeCard(c, index) {
     const el = tpl.content.firstElementChild.cloneNode(true);
     el.classList.add(`t-${c.type}`);
@@ -110,6 +164,15 @@
     el.querySelector(".date").textContent = c.dateLabel;
     el.querySelector(".topicName").textContent = c.topic;
     el.querySelector(".kind").textContent = TYPE_LABEL[c.type] || c.type;
+    const art = window.CardArt ? window.CardArt.pick(c) : "✨";
+    el.querySelector(".sticker").textContent = art;
+    el.querySelectorAll(".floats span").forEach((sp, i) => {
+      sp.textContent = art;
+      sp.style.left = `${8 + ((i * 23 + c.id.charCodeAt(i % c.id.length)) % 80)}%`;
+      sp.style.animationDelay = `${-i * 2.3}s`;
+      sp.style.animationDuration = `${11 + (i % 3) * 3}s`;
+      sp.style.fontSize = `${36 + (i % 3) * 22}px`;
+    });
 
     const front = el.querySelector(".front"), back = el.querySelector(".back");
     const swap = enFirst && c.en && ["vocab", "sentence"].includes(c.type);
@@ -136,12 +199,27 @@
     paintSave();
     saveBtn.addEventListener("click", (ev) => {
       ev.stopPropagation();
-      saved.has(c.id) ? saved.delete(c.id) : saved.add(c.id);
+      const adding = !saved.has(c.id);
+      adding ? saved.add(c.id) : saved.delete(c.id);
       store.set("fs.saved", [...saved]); paintSave();
+      if (adding) burst(el, null);
     });
     el.querySelector(".speak").addEventListener("click", (ev) => { ev.stopPropagation(); speak(c.forms ? [c.fr, ...c.forms].join(". ") : c.fr); });
     el.querySelector(".share").addEventListener("click", (ev) => { ev.stopPropagation(); share(c); });
-    el.addEventListener("click", () => { if (!el.classList.contains("no-back")) el.classList.toggle("revealed"); });
+    let tapTimer = null;
+    el.addEventListener("click", (ev) => {
+      if (tapTimer) { // double tap: save with a heart burst
+        clearTimeout(tapTimer); tapTimer = null;
+        if (!saved.has(c.id)) { saved.add(c.id); store.set("fs.saved", [...saved]); paintSave(); }
+        burst(el, ev);
+        return;
+      }
+      tapTimer = setTimeout(() => {
+        tapTimer = null;
+        if (!el.classList.contains("no-back")) el.classList.toggle("revealed");
+      }, 230);
+    });
+    seenObserver.observe(el);
     return el;
   }
 
